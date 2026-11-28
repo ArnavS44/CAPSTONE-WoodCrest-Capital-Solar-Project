@@ -1,12 +1,19 @@
 # CAPSTONE-1-WoodCrest-Capital-Solar-Project
 
-WoodCrest Capital is planning on developing a web application that connects to an internal database. The web application would have different purposes for WoodCrest staff and for tenants at their locations.
+WoodCrest Capital – Utility System
 
-Tenants would be able to view their utilities data regarding the property suite associated with them. 
+The WoodCrest Capital Utility and Billback Management System is a web application developed as part of our senior Capstone project at the University of North Texas. The application connects to a centralized database to simplify utility billing, property management, and expense allocation.
+The system reduces manual work by organizing property and utility information in one place while providing different functionalities based on user roles.
 
-Property managers would be able to manage the utilities, tenants, and suites associated with the properties that they have been tasked with managing.
+Tenants:
+Tenants can view their property and suite information, utility bills, invoices, and associated expenses.
 
-WoodCrest admins would be able to manage users, assign properties to property managers, and manage the site at large.
+Property Managers:
+Property managers can manage utilities, tenants, and suites associated with their assigned properties. They can also generate invoices and calculate shared property expenses.
+
+Administrators:
+Administrators can manage user accounts, assign properties to property managers, and oversee the entire application.
+
 
 # Team Members
 
