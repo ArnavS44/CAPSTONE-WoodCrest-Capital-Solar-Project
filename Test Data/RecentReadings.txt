@@ -40,3 +40,198 @@ Reading6 = {
 	Unit: gallon
 }
 
+Reading_Frisco_W1 = {
+	Meter: 111556
+	Date: 2025-01-01
+	Usage: 750
+	Unit: gallon
+}
+
+Reading_Frisco_E1 = {
+	Meter: 111753
+	Date: 2025-01-01
+	Usage: 1080
+	Unit: kWh
+}
+
+Reading_Frisco_W2 = {
+	Meter: 111556
+	Date: 2025-02-01
+	Usage: 285
+	Unit: gallon
+}
+
+Reading_Frisco_E2 = {
+	Meter: 111753
+	Date: 2025-02-01
+	Usage: 1415
+	Unit: kWh
+}
+
+Reading_Frisco_W3 = {
+	Meter: 111556
+	Date: 2025-03-01
+	Usage: 1415
+	Unit: gallon
+}
+
+Reading_Frisco_E3 = {
+	Meter: 111753
+	Date: 2025-03-01
+	Usage: 1500
+	Unit: kWh
+}
+
+Reading_Frisco_W4 = {
+	Meter: 111556
+	Date: 2025-04-01
+	Usage: 900
+	Unit: gallon
+}
+
+Reading_Frisco_E4 = {
+	Meter: 111753
+	Date: 2025-04-01
+	Usage: 1515
+	Unit: kWh
+}
+
+Reading_Frisco_W5 = {
+	Meter: 111556
+	Date: 2025-05-01
+	Usage: 1080
+	Unit: gallon
+}
+
+Reading_Frisco_E5 = {
+	Meter: 111753
+	Date: 2025-05-01
+	Usage: 1124
+	Unit: kWh
+}
+
+Reading_Frisco_W6 = {
+	Meter: 111556
+	Date: 2025-06-01
+	Usage: 1080
+	Unit: gallon
+}
+
+Reading_Frisco_E6 = {
+	Meter: 111753
+	Date: 2025-06-01
+	Usage: 2163
+	Unit: kWh
+}
+
+Reading_Frisco_W7 = {
+	Meter: 111556
+	Date: 2025-07-01
+	Usage: 1412
+	Unit: gallon
+}
+
+Reading_Frisco_E7 = {
+	Meter: 111753
+	Date: 2025-07-01
+	Usage: 1798
+	Unit: kWh
+}
+
+Reading_Frisco_W8 = {
+	Meter: 111556
+	Date: 2025-08-01
+	Usage: 1020
+	Unit: gallon
+}
+
+Reading_Frisco_E8 = {
+	Meter: 111753
+	Date: 2025-08-01
+	Usage: 2091
+	Unit: kWh
+}
+
+Reading_Frisco_W9 = {
+	Meter: 111556
+	Date: 2025-09-01
+	Usage: 2312
+	Unit: gallon
+}
+
+Reading_Frisco_E9 = {
+	Meter: 111753
+	Date: 2025-09-01
+	Usage: 1399
+	Unit: kWh
+}
+
+Reading_Frisco_W10 = {
+	Meter: 111556
+	Date: 2025-10-01
+	Usage: 2312
+	Unit: gallon
+}
+
+Reading_Frisco_E10 = {
+	Meter: 111753
+	Date: 2025-10-01
+	Usage: 1353
+	Unit: kWh
+}
+
+Reading_Frisco_W11 = {
+	Meter: 111556
+	Date: 2025-11-01
+	Usage: 466
+	Unit: gallon
+}
+
+Reading_Frisco_E11 = {
+	Meter: 111753
+	Date: 2025-11-01
+	Usage: 3244
+	Unit: kWh
+}
+
+Reading_Frisco_W12 = {
+	Meter: 111556
+	Date: 2025-12-01
+	Usage: 2112
+	Unit: gallon
+}
+
+Reading_Frisco_E12 = {
+	Meter: 111753
+	Date: 2025-12-01
+	Usage: 1446
+	Unit: kWh
+}
+
+Reading_Frisco_W13 = {
+	Meter: 111556
+	Date: 2026-01-01
+	Usage: 2119
+	Unit: gallon
+}
+
+Reading_Frisco_E13 = {
+	Meter: 111753
+	Date: 2026-01-01
+	Usage: 1544
+	Unit: kWh
+}
+
+Reading_Frisco_W14 = {
+	Meter: 111556
+	Date: 2026-02-01
+	Usage: 1890
+	Unit: gallon
+}
+
+Reading_Frisco_E14 = {
+	Meter: 111753
+	Date: 2026-02-01
+	Usage: 1500
+	Unit: kWh
+}
