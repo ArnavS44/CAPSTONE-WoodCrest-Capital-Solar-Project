@@ -7,3 +7,33 @@ Property1 = {
 	ZIP: 75033
 	Status: ACTIVE
 }
+
+Property2 = {
+	Name: Frisco UNT
+	Entity: Frisco UNT
+	Address: 123
+	City: Frisco
+	State: Texas
+	ZIP: 75033
+	Status: ACTIVE
+}
+
+Property3 = {
+	Name: Rufe Snow Drive
+	Entity: WC
+	Address: 123 Example Drive
+	City: North Richland Hills
+	State: Texas
+	ZIP: 76182
+	Status: ACTIVE
+}
+
+Property4 = {
+	Name: UNT Test
+	Entity: WC
+	Address: Test Drive 124
+	City: Denton
+	State: Texas
+	ZIP: 75013
+	Status: ACTIVE
+}
