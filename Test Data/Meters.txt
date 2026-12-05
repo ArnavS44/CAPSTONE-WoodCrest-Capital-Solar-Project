@@ -15,3 +15,39 @@ Meter2 = {
 	Utility: WATER
 	Status: ACTIVE
 }
+
+Meter3 = {
+	Name: 111556
+	Property: Frisco UNT
+	Account: 1017645
+	Type: MASTER
+	Utility: WATER
+	Status: ACTIVE
+}
+
+Meter4 = {
+	Name: 111753
+	Property: Frisco UNT
+	Account: 1015335
+	Type: MASTER
+	Utility: ELECTRIC
+	Status: ACTIVE
+}
+
+Meter5 = {
+	Name: 99070236
+	Property: Rufe Snow Drive
+	Account: 123
+	Type: MASTER
+	Utility: WATER
+	Status: ACTIVE
+}
+
+Meter6 = {
+	Name: 932048324
+	Property: Rufe Snow Drive
+	Account: 1234567
+	Type: MASTER
+	Utility: ELECTRIC
+	Status: ACTIVE
+}
