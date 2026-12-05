@@ -43,7 +43,7 @@ CREATE TABLE `wp_wc_invoice` (
   `subtotal` decimal(12,2) NOT NULL DEFAULT 0.00,
   `tax_total` decimal(12,2) NOT NULL DEFAULT 0.00,
   `total_amount` decimal(12,2) NOT NULL DEFAULT 0.00,
-  `status` enum('DRAFT','CONFIRMED','VOIDED','SENT') NOT NULL DEFAULT 'DRAFT',
+  `status` enum('DRAFT','UNDRAFTED') NOT NULL DEFAULT 'DRAFT',
   `created_at` datetime NOT NULL DEFAULT current_timestamp(),
   `confirmed_at` datetime DEFAULT NULL,
   `confirmed_by_user_id` bigint(20) UNSIGNED DEFAULT NULL
@@ -79,7 +79,7 @@ CREATE TABLE `wp_wc_master_utility_bill` (
   `period_start` date NOT NULL,
   `period_end` date NOT NULL,
   `total_amount` decimal(12,2) NOT NULL,
-  `status` enum('DRAFT','CONFIRMED','LOCKED') NOT NULL DEFAULT 'DRAFT',
+  `status` enum('DRAFT','UNDRAFTED') NOT NULL DEFAULT 'DRAFT',
   `created_by_user_id` bigint(20) UNSIGNED NOT NULL,
   `created_at` datetime NOT NULL DEFAULT current_timestamp()
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
