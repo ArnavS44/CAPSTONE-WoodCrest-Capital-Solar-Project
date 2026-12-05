@@ -1,0 +1,43 @@
+Annual1 = {
+  Property: Frisco UNT
+  Billing_Year: 2026
+  Expense_Year: 2025
+  SqFt: 6400
+  CAM: 15700
+  Insurance: 35000
+  Tax: 45000
+  Status: DRAFTED
+}
+
+Annual2 = {
+  Property: Rufe Snow Drive
+  Billing_Year: 2026
+  Expense_Year: 2025
+  SqFt: 14200
+  CAM: 50000
+  Insurance: 50000
+  Tax: 50000
+  Status: UNDRAFTED
+}
+
+Annual3 = {
+  Property: UNT
+  Billing_Year: 2026
+  Expense_Year: 2025
+  SqFt: 13600
+  CAM: 49999
+  Insurance: 120000
+  Tax: 200000
+  Status: DRAFTED
+}
+
+Annual4 = {
+  Property: UNT
+  Billing_Year: 2027
+  Expense_Year: 2026
+  SqFt: 13600
+  CAM: 50000
+  Insurance: 50000
+  Tax: 50000
+  Status: DRAFTED
+}
