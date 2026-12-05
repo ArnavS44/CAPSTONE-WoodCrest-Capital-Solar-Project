@@ -32,3 +32,52 @@ Suite5 = {
 	SqFt: 3600
 	Status: OCCUPIED
 }
+
+Suite6 = {
+	Property: Frisco UNT
+	Num: F101
+	SqFt: 1550
+	Status: VACANT
+}
+
+Suite7 = {
+	Property: Frisco UNT
+	Num: F102
+	SqFt: 1650
+	Status: VACANT
+}
+
+Suite8 = {
+	Property: Frisco UNT
+	Num: F103
+	SqFt: 1450
+	Status: VACANT
+}
+
+Suite9 = {
+	Property: Frisco UNT
+	Num: F104
+	SqFt: 1750
+	Status: VACANT
+}
+
+Suite10 = {
+	Property: Rufe Snow Drive
+	Num: 102
+	SqFt: 2500
+	Status: VACANT
+}
+
+Suite11 = {
+	Property: Rufe Snow Drive
+	Num: 106
+	SqFt: 5600
+	Status: VACANT
+}
+
+Suite12 = {
+	Property: Rufe Snow Drive
+	Num: 118
+	SqFt: 6100
+	Status: VACANT
+}
